@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        /* Container utama dengan lebar tetap 875px agar sama persis dengan banner */
+        .container {
+            width: 875px;
+            margin: 30px auto;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        /* Banner ASLI tetap persis ukuran dan posisi */
+        .banner {
+            width: 875px;
+            height: 583px;
+            margin: 0;
+            padding: 0;
+        }
+        .banner img {
+            width: 875px;
+            height: 583px;
+            display: block;
+        }
+        h2 {
+            text-align: center;
+            padding: 20px;
+            background-color: #f7b111;
+            color: white;
+            margin: 0;
+            font-size: 1.8em;
+        }
+        nav {
+            text-align: center;
+            padding: 15px;
+            background-color: #eee;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #27ae60;
+        }
+        /* Form tabel PERSIS lebar 875px dan rata tengah sempurna */
+        .form-table {
+            width: 875px;
+            background-color: yellow;
+            border-collapse: separate;
+            border-spacing: 0 10px;
+            margin: 0 auto;
+        }
+        .form-table td {
+            padding: 12px;
+            vertical-align: top;
+        }
+        .form-table td:first-child {
+            text-align: right;
+            font-weight: bold;
+            width: 220px;
+        }
+        input[type="text"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        .submit-row td {
+            text-align: center;
+            padding: 30px 0;
+        }
+        input[type="submit"] {
+            padding: 12px 30px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+        }
+        input[type="submit"]:hover {
+            background-color: #219653;
+        }
+        footer {
+            width: 875px;
+            text-align: center;
+            padding: 15px 0;
+            background-color: #f7b111;
+            color: white;
+            font-weight: bold;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- SEMUA ELEMEN DIPAKSA SAMA LEBAR 875PX DAN RATA TENGAH -->
+    <div class="container">
+        <!-- BANNER ASLI TIDAK DIUBAH SAMA SEKALI -->
+        <div class="banner">
+            <img src="02.jpg" alt="Banner Susu Murni" width="875" height="583">
+        </div>
+
+        <h2>Formulir Pendaftaran Anggota Susu Sehat Barokah</h2>
+
+        <!-- Navigasi -->
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="gallery.html">Gallery</a> |
+            <a href="contact us.html">Contact us</a> |
+            <a href="pemesanan.html">Pemesanan</a> |
+            <a href="About.html">About us</a>
+        </nav>
+
+        <!-- Form dengan lebar persis sama dengan banner -->
+        <form method="post">
+            <table class="form-table" border="0" cellpadding="10">
+                <tr>
+                    <td>Nama</td>
+                    <td><input type="text" name="nama" size="20" placeholder="Nama Anda" required></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td><input type="text" name="email" size="20" placeholder="Masukan Email anda" required></td>
+                </tr>
+                <tr>
+                    <td valign="top">Alamat</td>
+                    <td><textarea name="alamat" cols="30" rows="4" placeholder="Masukan alamat Anda" required></textarea></td>
+                </tr>
+                <tr>
+                    <td>Kota</td>
+                    <td>
+                        <select name="kota" required>
+                            <option value="">---Pilih Kota---</option>
+                            <option value="Depok">Depok</option>
+                            <option value="Bandung">Bandung</option>
+                            <option value="Bogor">Bogor</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>
+                        <input type="radio" name="jk" value="Pria" required> Pria<br>
+                        <input type="radio" name="jk" value="Wanita"> Wanita
+                    </td>
+                </tr>
+                <tr>
+                    <td>Tanggal Lahir</td>
+                    <td><input type="date" name="tanggal" required></td>
+                </tr>
+                <tr>
+                    <td>Pekerjaan</td>
+                    <td>
+                        <select name="pekerjaan" required>
+                            <option value="">---Pilih---</option>
+                            <option value="Wiraswasta">Wiraswasta</option>
+                            <option value="PNS">PNS</option>
+                            <option value="Tidak ada">Tidak ada</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Hobby</td>
+                    <td>
+                        <input type="radio" name="hoby" value="Mancing" required> Mancing <br>
+                        <input type="radio" name="hoby" value="Tidur"> Tidur<br>
+                        <input type="radio" name="hoby" value="Kulineran"> Kulineran<br>
+                        <input type="radio" name="hoby" value="olahraga"> Olahraga<br>
+                        <input type="radio" name="hoby" value="baca buku"> Baca buku
+                    </td>
+                </tr>
+                <tr>
+                    <td>No Telepon</td>
+                    <td><input type="number" name="no_telepon" size="20" placeholder="Masukan nomor telepon Anda" required></td>
+                </tr>
+                <tr>
+                    <td>Upload File</td>
+                    <td><input type="file" name="file" required></td>
+                </tr>
+                <tr class="submit-row">
+                    <td colspan="2">
+                        <input type="submit" value="Submit"><br><br>
+                        <a href="beranda.html">Home</a> |
+                        <a href="gallery.html">Gallery</a> |
+                        <a href="contact us.html">Contact us</a> |
+                        <a href="pemesanan.html">Pemesanan</a> |
+                        <a href="about.html">About us</a>
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <footer>
+            <p>&copy; CopyRight (Muhamar Panji Primantoro - 251011700155 - 01FISP003) - 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

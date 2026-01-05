@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan Susu Murni</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        /* Container utama lebar tetap 875px agar sama dengan banner */
+        .container {
+            width: 875px;
+            margin: 30px auto;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        /* Banner ASLI persis seperti halaman-halaman sebelumnya */
+        .banner {
+            width: 875px;
+            height: 583px;
+            margin: 0;
+            padding: 0;
+        }
+        .banner img {
+            width: 875px;
+            height: 583px;
+            display: block;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #f7b111;
+            color: white;
+            margin: 0;
+            font-size: 1.8em;
+        }
+        nav {
+            text-align: center;
+            padding: 15px;
+            background-color: #eee;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #27ae60;
+        }
+        section {
+            padding: 40px;
+        }
+        fieldset {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+        legend {
+            font-weight: bold;
+            font-size: 1.2em;
+            padding: 0 10px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="tel"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 12px 25px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+            margin-right: 15px;
+        }
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            background-color: #219653;
+        }
+        footer {
+            width: 875px;
+            text-align: center;
+            padding: 15px 0;
+            background-color: #f7b111;
+            color: white;
+            font-weight: bold;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- SEMUA ELEMEN SAMA LEBAR 875PX DAN SIMETRIS SEPERTI HALAMAN LAIN -->
+    <div class="container">
+        <!-- BANNER ASLI TETAP MENGGUNAKAN KODE ANDA -->
+        <div class="banner">
+            <img src="02.jpg" alt="Banner Susu Murni" width="875" height="583">
+        </div>
+
+        <header>
+            <h1>Form Pemesanan Susu Murni</h1>
+        </header>
+
+        <!-- Navigasi -->
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="gallery.html">Gallery</a> |
+            <a href="contact us.html">Contact us</a> |
+            <a href="pemesanan.html">Pemesanan</a> |
+            <a href="About.html">About us</a>
+        </nav>
+
+        <section>
+            <form action="/submit-pesanan" method="post">
+                <fieldset>
+                    <legend>Data Pelanggan</legend>
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" required>
+
+                    <label for="alamat">Alamat Pengiriman:</label>
+                    <textarea id="alamat" name="alamat" rows="4" required></textarea>
+
+                    <label for="telepon">Nomor Telepon:</label>
+                    <input type="tel" id="telepon" name="telepon" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pilihan Produk</legend>
+                    <label for="produk">Pilih Produk Susu:</label>
+                    <select id="produk" name="produk" required>
+                        <option value="">-- Pilih Produk --</option>
+                        <option value="original">Susu Murni Original - Rp 15.000 / liter</option>
+                        <option value="cokelat">Susu Murni Cokelat - Rp 18.000 / liter</option>
+                        <option value="stroberi">Susu Murni Stroberi - Rp 19.000 / liter</option>
+                        <option value="fullcream">Susu Murni Full Cream - Rp 20.000 / liter</option>
+                    </select>
+
+                    <label for="jumlah">Jumlah (liter):</label>
+                    <input type="number" id="jumlah" name="jumlah" min="1" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Catatan Tambahan</legend>
+                    <label for="catatan">Catatan (opsional):</label>
+                    <textarea id="catatan" name="catatan" rows="4"></textarea>
+                </fieldset>
+
+                <input type="submit" value="Kirim Pesanan">
+                <input type="reset" value="Reset Form">
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; CopyRight (Muhamar Panji Primantoro - 251011700155 - 01FISP003) - 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

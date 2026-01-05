@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Peternakan Susu Sehat</title>
+    
+    <!-- JavaScript untuk jam real-time -->
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const options = {
+                timeZone: 'Asia/Jakarta',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: false
+            };
+            const timeString = now.toLocaleTimeString('id-ID', options);
+            const dateString = now.toLocaleDateString('id-ID', { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
+            
+            document.getElementById('realtime-clock').innerHTML = 
+                dateString + ' <br> Jam: ' + timeString;
+        }
+        
+        // Update jam setiap detik
+        setInterval(updateClock, 1000);
+        
+        // Jalankan sekali saat halaman dibuka
+        window.onload = updateClock;
+    </script>
+</head>
+<body>
+    <table align="center" border="1" width="875">
+        <!-- Banner -->
+        <tr>
+            <td>
+                <img src="02.jpg" alt="Banner Susu Murni" width="875" height="583">
+            </td>
+        </tr>
+        <!-- Menu Navigasi -->
+        <tr>
+            <td align="right">
+                <a href="beranda.html">Home</a> |
+                <a href="gallery.html">Gallery</a> |
+                <a href="contact us.html">Contact us</a> |
+                <a href="pemesanan.html">Pemesanan</a> |
+                <a href="About.html">About us</a>
+            </td>
+        </tr>
+        <!-- Konten -->
+        <tr>
+            <td>
+                <h2>Pengenalan Produk Susu Murni</h2>
+                <font face="verdana" color="green" size="2">          
+                <p>
+                    Selamat datang di dunia kesegaran dan kelezatan alami dengan produk susu murni kami, sebuah pilihan premium untuk Anda dan keluarga yang mengutamakan kesehatan, kualitas, dan cita rasa terbaik. Susu murni kami dihasilkan dari peternakan sapi pilihan yang dkelola dengan standar tertinggi, memastikan setiap tetes susu yang sampai ke tangan Anda adalah murni, alami, dan penuh nutrisi. Diproduksi tanpa tambahan hormon, bahan pengawet, atau zat kimia buatan, susu ini menjaga keaslian rasa dan kandungan gizi yang dibutuhkan tubuh untuk menjalani hari dengan penuh energi.
+                </p>
+                <p>
+                    Susu murni kami kaya akan nutrisi esensial seperti protein berkualitas tinggi, yang mendukung pertumbuhan dan perbaikan jaringan tubuh, serta kalsium untuk menjaga kekuatan tulang dan gigi. Selain itu, kandungan vitamin D dan B12 di dalamnya membantu meningkatkan daya tahan tubuh dan mendukung fungsi sistem saraf. Dengan tekstur yang lembut dan cita rasa <em>creamy</em> yang khas, susu murni ini tidak hanya menjadi minuman menyegarkan, tetapi juga bahan serbaguna untuk berbagai kebutuhan kuliner.
+                </p>
+                <p>
+                    Dengan tekstur yang lembut, halus, dan cita rasa <em>creamy</em> yang khas, susu murni kami tidak hanya menjadi minuman yang menyegarkan untuk dinikmati kapan saja, tetapi juga bahan serbaguna untuk berbagai kreasi kuliner. Mulai dari menambah kelezatan pada secangkir kopi atau teh pagi Anda, hingga menjadi bahan dasar untuk smoothie, saus, kue, atau hidangan penutup favorit keluarga, susu murni kami memberikan sentuhan istimewa pada setiap resep. Proses produksi kami yang higienis dan berteknologi modern memastikan bahwa setiap kemasan susu tetap segar lebih lama tanpa mengorbankan kualitas dan keaslian rasa, sehingga Anda dapat menikmati manfaatnya kapan pun dan di mana pun.
+                </p>
+                <p>
+                    Kami percaya bahwa kesehatan adalah investasi jangka panjang, dan susu murni kami hadir untuk menjadi bagian dari perjalanan Anda menuju gaya hidup yang lebih sehat dan seimbang. Dengan memilih susu murni kami, Anda tidak hanya memilih produk berkualitas tinggi, tetapi juga mendukung praktik peternakan yang ramah lingkungan dan bertanggung jawab. Setiap teguk susu murni kami adalah bukti komitmen kami untuk menghadirkan yang terbaik dari alam langsung ke meja Anda. Nikmati kesegaran alami dan kebaikan nutrisi susu murni kami, dan rasakan perbedaannya dalam setiap momen kehidupan Anda!
+                </p>
+                </font>
+                <h1>Manfaat Meminum Susu Murni</h1>
+                <table bgcolor="pink" border="1" width="875">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Manfaat</th>
+                            <th>Penjelasan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Memperkuat Tulang & Gigi</td>
+                            <td>Kaya kalsium dan vitamin D alami, mencegah osteoporosis.</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Meningkatkan Kekebalan Tubuh</td>
+                            <td>Mengandung protein berkualitas tinggi dan probiotik alami.</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Mendukung Pertumbuhan Anak</td>
+                            <td>Sumber protein, lemak sehat, dan nutrisi esensial.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Menjaga Kesehatan Jantung</td>
+                            <td>Lemak susu alami membantu keseimbangan kolesterol baik.</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Meningkatkan Kualitas Tidur</td>
+                            <td>Mengandung triptofan alami yang membantu produksi serotonin.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+        <!-- Footer dengan Jam Real-Time -->
+        <tr>
+            <td bgcolor="#f7b111" height="80" align="center">
+                <table width="100%">
+                    <tr>
+                        <td align="left" style="padding-left: 20px; color: white; font-weight: bold;">
+                            <div id="realtime-clock"></div>
+                        </td>
+                        <td align="center" style="color: white;">
+                            &copy; CopyRight (Muhamar Panji Primantoro - 251011700155 - 01FISP003) - 2025
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

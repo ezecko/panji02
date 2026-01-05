@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery Produk Susu Murni</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        /* Container utama lebar tetap 875px agar sama dengan banner */
+        .container {
+            width: 875px;
+            margin: 30px auto;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        /* Banner ASLI persis seperti halaman sebelumnya */
+        .banner {
+            width: 875px;
+            height: 583px;
+            margin: 0;
+            padding: 0;
+        }
+        .banner img {
+            width: 875px;
+            height: 583px;
+            display: block;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #f7b111;
+            color: white;
+            margin: 0;
+            font-size: 1.8em;
+        }
+        nav {
+            text-align: center;
+            padding: 15px;
+            background-color: #eee;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #27ae60;
+        }
+        /* Gallery produk dalam grid simetris */
+        section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+        }
+        article {
+            width: 300px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        article:hover {
+            transform: translateY(-10px);
+        }
+        article img {
+            width: 250px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        article h2 {
+            margin: 15px 0 10px;
+            color: #27ae60;
+        }
+        article p {
+            margin: 8px 0;
+            color: #555;
+        }
+        footer {
+            width: 875px;
+            text-align: center;
+            padding: 15px 0;
+            background-color: #f7b111;
+            color: white;
+            font-weight: bold;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- SEMUA ELEMEN SAMA LEBAR 875PX DAN SIMETRIS SEPERTI HALAMAN SEBELUMNYA -->
+    <div class="container">
+        <!-- BANNER ASLI TETAP MENGGUNAKAN KODE ANDA -->
+        <div class="banner">
+            <img src="02.jpg" alt="Banner Susu Murni" width="875" height="583">
+        </div>
+
+        <header>
+            <h1>Gallery Produk Susu Murni</h1>
+        </header>
+
+        <!-- Navigasi -->
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="gallery.html">Gallery</a> |
+            <a href="contact us.html">Contact us</a> |
+            <a href="pemesanan.html">Pemesanan</a> |
+            <a href="About.html">About us</a>
+        </nav>
+
+        <!-- Gallery Produk -->
+        <section>
+            <!-- Produk 1: Susu Murni Original -->
+            <article>
+                <img src="murni.jpg" alt="Susu Murni Original" width="250" height="200">
+                <h2>Susu Murni Original</h2>
+                <p>Susu segar dari sapi pilihan, tanpa bahan tambahan.</p>
+                <p>Harga: Rp 15.000 / liter</p>
+            </article>
+
+            <!-- Produk 2: Susu Murni Cokelat -->
+            <article>
+                <img src="coklat.jpg" alt="Susu Murni Cokelat" width="250" height="200">
+                <h2>Susu Murni Cokelat</h2>
+                <p>Rasa cokelat alami, cocok untuk anak-anak.</p>
+                <p>Harga: Rp 18.000 / liter</p>
+            </article>
+
+            <!-- Produk 3: Susu Murni Stroberi -->
+            <article>
+                <img src="strawberry.jpg" alt="Susu Murni Stroberi" width="250" height="200">
+                <h2>Susu Murni Stroberi</h2>
+                <p>Aroma stroberi segar, manis alami.</p>
+                <p>Harga: Rp 19.000 / liter</p>
+            </article>
+
+            <!-- Produk 4: Susu Murni Full Cream -->
+            <article>
+                <img src="fullCream.jpg" alt="Susu Murni Full Cream" width="250" height="200">
+                <h2>Susu Murni Full Cream</h2>
+                <p>Kaya kalsium, ideal untuk pertumbuhan tulang.</p>
+                <p>Harga: Rp 20.000 / liter</p>
+            </article>
+        </section>
+
+        <footer>
+            <p>&copy; CopyRight (Muhamar Panji Primantoro - 251011700155 - 01FISP003) - 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
